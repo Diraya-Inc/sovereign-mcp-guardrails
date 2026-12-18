@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sovereign-mcp-guardrails"
+version = "0.1.0"
+description = "Zero-dependency deterministic RBAC, PII redaction, human-in-the-loop approval gates, and hash-chained audit logging for Model Context Protocol (MCP) enterprise tools."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Diraya Inc.", email = "Contact@diraya.ca"}
+]
+keywords = ["mcp", "model-context-protocol", "sovereign-ai", "agentic-ai", "rbac", "pii-redaction", "audit-log", "pipeda", "pdpl"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://diraya.ca/sovereign-ai/"
+Security = "https://diraya.ca/security/"
+Repository = "https://github.com/Diraya-Inc/sovereign-mcp-guardrails"
+
+[tool.setuptools.packages.find]
+where = ["src"]
