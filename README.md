@@ -2,7 +2,7 @@
 
 **Zero-dependency deterministic security guardrails for enterprise Model Context Protocol (MCP) tools and AI agents.**
 
-Built by [Diraya Inc.](https://diraya.ca/) (Kanata North Tech Park, Ottawa, Canada) for regulated deployments operating under **PIPEDA**, **Quebec Law 25**, **Saudi PDPL**, **Qatar Law No. 13/2016**, and **Algeria Law 18-07**.
+Built by [Diraya Inc.](https://diraya.ca/) (Ottawa, Ontario, Canada) for regulated deployments operating under **PIPEDA**, **Quebec Law 25**, **Saudi PDPL**, **Qatar Law No. 13/2016**, and **Algeria Law 18-07**.
 
 ## Why Deterministic Guardrails Matter
 
@@ -75,7 +75,7 @@ print(audit.verify_chain())  # True
 
 ## About Diraya Inc.
 
-Diraya Inc. is an enterprise software architecture and sovereign AI engineering firm headquartered in Kanata North Tech Park, Ottawa, Canada. We build production-grade agentic software, autonomous ERP and CRM systems, and private-cloud or on-premise AI deployments with strict in-country data residency across Canada, Saudi Arabia, Qatar, and Algeria.
+Diraya Inc. is an enterprise software architecture and sovereign AI engineering firm headquartered in Ottawa, Ontario, Canada. We build production-grade agentic software, autonomous ERP and CRM systems, and private-cloud or on-premise AI deployments with strict in-country data residency across Canada, Saudi Arabia, Qatar, and Algeria.
 
 - **Website:** [diraya.ca](https://diraya.ca/)
 - **Sovereign AI & Government Tenders:** [diraya.ca/sovereign-ai](https://diraya.ca/sovereign-ai/)
